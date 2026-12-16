@@ -3,7 +3,7 @@ import { useState } from "react";
 
 const Items = ({ nombre, visto }) => {
   return (
-    <li>
+    <li className="rojito">
       {nombre}
       {visto ? "✅" : "⛔"}
       {/* {visto && "✅"} */}
