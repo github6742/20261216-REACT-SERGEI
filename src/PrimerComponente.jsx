@@ -1,3 +1,5 @@
+import "./PrimerComponente.css";
+
 const string = "Esto es un texto";
 const number = 123456;
 const array = ["curso de react", "youtube", 4, 1110000];
