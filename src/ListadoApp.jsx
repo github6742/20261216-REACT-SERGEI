@@ -1,9 +1,10 @@
 import React from "react";
 import { useState } from "react";
+import AgregarTarea from "./components/AgregarTarea";
 
 const Items = ({ nombre, visto }) => {
   return (
-    <li className="rojito">
+    <li>
       {nombre}
       {visto ? "✅" : "⛔"}
       {/* {visto && "✅"} */}
@@ -26,20 +27,17 @@ const ListadoApp = () => {
   const [arreglo, setArreglo] = useState(listadoSecciones);
 
   const addTask = () => {
-    // arreglo.push({ nombre: "nuevo", visto: false });
     setArreglo([...arreglo, { nombre: "nuevo", visto: false }]);
-    console.log(arreglo);
   };
-  console.log(arreglo);
   return (
     <>
       <h1>Listado de Temas del Curso</h1>
+      <AgregarTarea></AgregarTarea>
       <ol>
         {arreglo.map((item, index) => (
           <Items key={index} nombre={item.nombre} visto={item.visto}></Items>
         ))}
       </ol>
-      <button onClick={() => addTask()}>Agregar Tarea</button>
     </>
   );
 };
