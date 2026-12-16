@@ -1,4 +1,5 @@
 import React from "react";
+import { useState } from "react";
 
 // //   const handleClick = (event, p2) => {
 // const handleClick = (value) => {
@@ -14,17 +15,17 @@ import React from "react";
 // };
 
 const ContadorApp = ({ value }) => {
+  const [contador, setContador] = useState(value);
   const handleClick = () => {
-    value += 1;
-    console.log(value);
+    setContador(contador + 1);
   };
   return (
     <>
       <h1>Contador: </h1>
-      <p>{value}</p>
+      <p>{contador}</p>
       {/* <Button /> */}
       {/* <button onClick={handleClick}>Soy un botton</button> */}
-      <button onClick={handleClick}>Soy el boton 2</button>
+      <button onClick={handleClick}>Cambiar</button>
     </>
   );
 };
