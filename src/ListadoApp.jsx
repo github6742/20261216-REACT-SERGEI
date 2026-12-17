@@ -32,7 +32,7 @@ const ListadoApp = () => {
   return (
     <>
       <h1>Listado de Temas del Curso</h1>
-      <AgregarTarea></AgregarTarea>
+      <AgregarTarea agregarTarea={setArreglo}></AgregarTarea>
       <ol>
         {arreglo.map((item, index) => (
           <Items key={index} nombre={item.nombre} visto={item.visto}></Items>

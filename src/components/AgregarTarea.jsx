@@ -1,14 +1,18 @@
 import { useState } from "react";
 
-const AgregarTarea = () => {
+const AgregarTarea = ({ agregarTarea }) => {
   const [inputValue, setInputValue] = useState("");
   const onInputChange = (event) => {
     setInputValue(event.target.value);
     console.log(inputValue);
   };
   const onSubmit = (event) => {
+    const envio = {
+      nombre: inputValue,
+      visto: false,
+    };
     event.preventDefault();
-    console.log("formularios");
+    agregarTarea((tareas) => [...tareas, envio]);
   };
   return (
     <form onSubmit={onSubmit}>
