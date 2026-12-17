@@ -2,10 +2,10 @@ import { useState } from "react";
 import UserList from "./components/UserList";
 
 const UsersApp = () => {
-  const [endPoint, setendPoint] = useState("users");
+  const [endPoint, setEndPoint] = useState("users");
 
   const handleFetch = () => {
-    setendPoint("comments");
+    setEndPoint("comments");
   };
 
   return (
