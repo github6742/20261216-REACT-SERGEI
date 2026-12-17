@@ -4,15 +4,15 @@ const AgregarTarea = ({ agregarTarea }) => {
   const [inputValue, setInputValue] = useState("");
   const onInputChange = (event) => {
     setInputValue(event.target.value);
-    console.log(inputValue);
   };
   const onSubmit = (event) => {
-    const envio = {
-      nombre: inputValue,
-      visto: false,
-    };
+    // const envio = {
+    //   nombre: inputValue,
+    //   visto: false,
+    // };
     event.preventDefault();
-    agregarTarea((tareas) => [...tareas, envio]);
+    // agregarTarea((tareas) => [...tareas, envio]);
+    agregarTarea(inputValue);
   };
   return (
     <form onSubmit={onSubmit}>
